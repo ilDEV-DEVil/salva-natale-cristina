@@ -11,14 +11,14 @@
   "endMessage": "Buon Natale, {{p.nome}}! Grazie per aver salvato il Natale (e per il lavoro non retribuito).",
   "characters": {
     "Narratore": {
-      "image": "",
-      "name": "",
-      "genere": "F"
+      "image": "images/characters/narratore.png",
+      "name": "Nimesh (narratore)",
+      "genere": "M"
     },
     "Protagonista": {
-      "image": "",
-      "name": "",
-      "genere": "M"
+      "image": "images/characters/protagonista.png",
+      "name": "Cristina",
+      "genere": "F"
     },
     "Grumpo": {
       "image": "images/characters/Grumpo.png",
